@@ -1,0 +1,5 @@
+this file contains the profile of students.
+their name 
+passout year
+collage
+branch

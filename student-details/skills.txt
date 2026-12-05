@@ -1,0 +1,4 @@
+this file contains student skills
+their learned technologies
+projects
+etc.
